@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" fill="none">
+  <defs>
+    <linearGradient id="bgSocial" x1="0" y1="0" x2="1024" y2="576" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#E7EBF0" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="576" fill="url(#bgSocial)" />
+  <rect x="0" y="510" width="1024" height="66" fill="#DFE4EA" />
+
+  <!-- Left App Icon -->
+  <rect x="150" y="102" width="214" height="214" rx="44" fill="#FFFFFF" stroke="#E2E6EC" stroke-width="2" />
+  <rect x="172" y="124" width="170" height="170" rx="34" fill="#181A20" />
+  <circle cx="242" cy="196" r="28" fill="#E62429" />
+  <circle cx="288" cy="184" r="18" fill="#FFFFFF" />
+  <path d="M204 252C204 231 221 218 242 218C263 218 280 231 280 252" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" />
+
+  <!-- Title & Pill -->
+  <text x="257" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="44" fill="#182026">ReMan Social</text>
+  <text x="257" y="422" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5A6672">Social Media Platform</text>
+  <rect x="128" y="446" width="258" height="38" rx="19" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1.5" />
+  <text x="257" y="471" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2A343E">Connect. Share. Engage.</text>
+
+  <!-- Right Phone Mockup -->
+  <rect x="614" y="56" width="234" height="462" rx="38" fill="#111317" />
+  <rect x="624" y="66" width="214" height="442" rx="30" fill="#FFFFFF" />
+  <rect x="698" y="76" width="66" height="16" rx="8" fill="#111317" />
+  <text x="644" y="120" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16" fill="#182026">ReMan Social</text>
+  <rect x="642" y="136" width="178" height="118" rx="12" fill="#F4F6F9" stroke="#E4E8EE" />
+  <circle cx="670" cy="166" r="14" fill="#E62429" />
+  <rect x="694" y="156" width="94" height="10" rx="4" fill="#182026" />
+  <rect x="694" y="172" width="62" height="8" rx="4" fill="#8C97A4" />
+  <rect x="656" y="196" width="150" height="42" rx="8" fill="#FFFFFF" />
+  <rect x="642" y="268" width="178" height="118" rx="12" fill="#F4F6F9" stroke="#E4E8EE" />
+  <circle cx="670" cy="298" r="14" fill="#182026" />
+  <rect x="694" y="288" width="102" height="10" rx="4" fill="#182026" />
+  <rect x="694" y="304" width="70" height="8" rx="4" fill="#8C97A4" />
+  <rect x="656" y="328" width="150" height="42" rx="8" fill="#FFFFFF" />
+  <rect x="642" y="400" width="178" height="72" rx="12" fill="#182026" />
+  <text x="731" y="442" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">Live Community Feed</text>
+</svg>

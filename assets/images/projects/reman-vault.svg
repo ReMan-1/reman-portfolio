@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 576" fill="none">
+  <defs>
+    <linearGradient id="bgVault" x1="0" y1="0" x2="1024" y2="576" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#E7EBF0" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="576" fill="url(#bgVault)" />
+  <rect x="0" y="510" width="1024" height="66" fill="#DFE4EA" />
+
+  <!-- Left App Icon -->
+  <rect x="150" y="102" width="214" height="214" rx="44" fill="#FFFFFF" stroke="#E2E6EC" stroke-width="2" />
+  <rect x="172" y="124" width="170" height="170" rx="34" fill="#1F242B" />
+  <rect x="218" y="192" width="78" height="62" rx="12" fill="#FFFFFF" />
+  <path d="M234 192V172C234 159 244 149 257 149C270 149 280 159 280 172V192" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+  <circle cx="257" cy="223" r="10" fill="#E62429" />
+
+  <!-- Title & Pill -->
+  <text x="257" y="382" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="44" fill="#182026">ReMan Vault</text>
+  <text x="257" y="422" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5A6672">Secure Digital Vault</text>
+  <rect x="118" y="446" width="278" height="38" rx="19" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1.5" />
+  <text x="257" y="471" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#2A343E">Encrypted. Private. Protected.</text>
+
+  <!-- Right Laptop/Desktop Mockup -->
+  <rect x="520" y="102" width="414" height="284" rx="18" fill="#16191D" />
+  <rect x="534" y="116" width="386" height="250" rx="8" fill="#FFFFFF" />
+  <rect x="534" y="116" width="102" height="250" fill="#F3F5F8" />
+  <rect x="548" y="138" width="74" height="14" rx="4" fill="#182026" />
+  <rect x="548" y="170" width="66" height="10" rx="3" fill="#CBD3DC" />
+  <rect x="548" y="192" width="58" height="10" rx="3" fill="#CBD3DC" />
+  <rect x="548" y="214" width="64" height="10" rx="3" fill="#E62429" />
+
+  <rect x="654" y="138" width="246" height="58" rx="10" fill="#182026" />
+  <text x="674" y="173" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">Vault Status: Locked &amp; Safe</text>
+  <rect x="654" y="212" width="116" height="126" rx="10" fill="#F5F7FA" stroke="#E2E6EC" />
+  <rect x="784" y="212" width="116" height="126" rx="10" fill="#F5F7FA" stroke="#E2E6EC" />
+  <circle cx="712" cy="258" r="20" fill="#E62429" />
+  <circle cx="842" cy="258" r="20" fill="#182026" />
+  <rect x="678" y="294" width="68" height="10" rx="4" fill="#5A6672" />
+  <rect x="808" y="294" width="68" height="10" rx="4" fill="#5A6672" />
+
+  <rect x="492" y="388" width="470" height="18" rx="9" fill="#C4CBD4" />
+</svg>
